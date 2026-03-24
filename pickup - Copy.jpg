@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOVING HOMES</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.png" alt="Loving Homes Logo">
+</div><div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<nav id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="products.html">products</a>
+<a href="packages.html">Packages</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<h1 class="fancy-text">Loving Homes</h1>
+
+<div class="text-container">
+ <p id="homeText" class="normal-text">
+    We offer a premium, safe, and nurturing environment where your cherished dogs receive personalized care, endless attention, and a true sense of home, ensuring their happiness and well-being while you are away.
+  </p>
+  
+  <div class="text-buttons">
+    <button onclick="speakEnglish(homeText.innerText)">🔊 Play</button>
+    <button onclick="zoomIn()">🔍 Zoom In</button>
+    <button onclick="zoomOut()">🔎 Zoom Out</button>
+  </div>
+</div>
+<div class="image-row">
+  <img src="dog1.avif" alt="Dog 1">
+  <img src="dog2.jpg" alt="Dog 2">
+  <img src="dog3.avif" alt="Dog 3">
+  <img src="dog4.jpg" alt="Dog 4">
+</div>
+
+
+</div>
+
+<footer>
+© 2026 LOVING HOMES Hotels
+<div>📞 +967 782451520</div>
+<div>📍 Hong Kong, china</div>
+</footer>
+
+</body>
+</html>

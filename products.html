@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Packages - Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+
+
+</head>
+<body>
+
+<header>
+<div class="logo">LOVING HOMES</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<nav id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="products.html">Products</a>
+<a href="packages.html">Packages</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button class="help-btn" onclick="showPackageAdvice()">help</button>
+</header>
+
+<main class="section">
+<h1 class="page-title">Our Packages</h1>
+
+<div class="tools-buttons">
+<button onclick="speakEnglish(document.querySelector('.section').innerText)">🔊 Play</button>
+<button onclick="zoomIn()">🔍 Zoom In</button>
+<button onclick="zoomOut()">🔎 Zoom Out</button>
+</div>
+
+<div class="packages-layout">
+
+<!-- Classic Package → الحزمة على اليسار -->
+<div class="package-row">
+  <div class="package classic">
+    <h2>Classic Package</h2>
+    <ul>
+      <li>Walks: 3 times daily</li>
+      <li>3 activities daily</li>
+      <li>Indoor play kennel</li>
+      <li>Relaxation area</li>
+      <li>Grooming and cleaning session</li>
+    </ul>
+  </div>
+  <div class="package-text">
+    Best for calm or small dogs who enjoy simple daily care.
+  </div>
+</div>
+
+<!-- Advanced Package → الحزمة على اليمين -->
+<div class="package-row">
+  <div class="package advanced">
+    <h2>Advanced Package</h2>
+    <ul>
+      <li>Walks: 2 times daily</li>
+      <li>Outdoor play area</li>
+      <li>Agility track</li>
+      <li>Sand digging area</li>
+      <li>Daily photo updates</li>
+    </ul>
+  </div>
+  <div class="package-text">
+    Ideal for active dogs who love outdoor play and movement.
+  </div>
+</div>
+
+<!-- Premium Package → الحزمة على اليسار -->
+<div class="package-row">
+  <div class="package premium">
+    <h2>Premium Package</h2>
+    <ul>
+      <li>Walks: 4 times daily</li>
+      <li>4 activities daily</li>
+      <li>Indoor and outdoor kennel</li>
+      <li>Personal grooming and cleaning session</li>
+      <li>Daily photo and video updates</li>
+      <li>Special rewards as agreed with the owner</li>
+    </ul>
+    <p class="highlight">This is the premium package</p>
+  </div>
+  <div class="package-text">
+    Perfect for dogs that need full attention and luxury care.
+  </div>
+</div>
+
+</div>
+
+<div class="packages-note-box">
+Custom packages are available for long stays or for dogs with additional requirements. Clients should contact the company to arrange any customized packages.
+</div>
+
+</main>
+
+<script>
+function showPackageAdvice() {
+alert(
+"Package Advice:\n\n" +
+"• For small or calm dogs, the Classic Package is suitable.\n" +
+"• For active dogs who enjoy outdoor activities, the Advanced Package is ideal.\n" +
+"• For dogs that need full attention, extra activities, and premium care, choose the Premium Package."
+);
+}
+</script>
+
+<footer>
+© 2026 LOVING HOMES Hotels
+<div>📞 +967 782451520</div>
+<div>📍 Hong Kong, China</div>
+</footer>
+
+</body>
+</html>

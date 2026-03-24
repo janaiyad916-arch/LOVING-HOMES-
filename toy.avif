@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">Our Services</div>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <nav id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">products</a>
+    <a href="packages.html">Packages</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+</header>
+
+<main>
+  <h2 class="page-title">Luxury Services for Your Dogs</h2>
+  <div class="text-buttons">
+  <button onclick="speakEnglish(document.querySelector('.page-title').innerText)">🔊 Play</button>
+  <button onclick="zoomIn()">🔍 Zoom In</button>
+  <button onclick="zoomOut()">🔎 Zoom Out</button>
+</div>
+
+
+  <div class="services-grid">
+    <div class="service-item">
+      <img src="pickup.jpg" alt="Delivery Service">
+      <h3 >Delivery Service</h3>
+    </div>
+
+    <div class="service-item">
+      <img src="shaving.jpg" alt="Grooming & Spa">
+      <h3> Grooming & Spa </h3>
+    </div>
+
+    <div class="service-item">
+      <img src="sick.jpg" alt="Veterinary Services">
+      <h3> Veterinary Services</h3>
+    </div>
+
+    <div class="service-item">
+      <img src="walking.jpg" alt="Safe Outdoor Pastures">
+      <h3> Safe Outdoor Pastures </h3>
+    </div>
+
+    <div class="service-item">
+      <img src="room.jpg" alt="Heated & Cooled Rooms">
+      <h3>   Heated & Cooled Rooms</h3>
+    </div>
+
+    <div class="service-item other-facilities" onclick="showOtherFacilities()">
+  <img src="service.jpg" alt="Other Facilities">
+  <h3> Other Facilities</h3>
+  <p class="click-hint"> click here to more info  </p>
+  
+</div>
+</main>
+
+
+<footer>
+  © 2026 LOVING HOMES Hotels
+  <div>📞 +967 782451520</div>
+<div>📍  Hong Kong, china</div>
+</footer>
+
+</body>
+</html>
